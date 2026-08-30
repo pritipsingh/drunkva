@@ -1,5 +1,7 @@
 # Drunkva
 
+![Drunkva](ios/cover.png)
+
 Strava, but for the pub.
 
 Log a night out the way you'd log a run: start a session, add drinks as you go, hop
