@@ -1,0 +1,17 @@
+# Secrets and personal data - never commit these.
+# (Comments must be on their own line; git has no inline comments.)
+backend/drunkva.db
+backend/drunkva.db-journal
+backend/media/
+.env
+*.log
+
+# Build output
+.venv/
+__pycache__/
+*.pyc
+ios/build/
+ios/Drunkva.xcodeproj/project.xcworkspace/xcuserdata/
+ios/Drunkva.xcodeproj/xcuserdata/
+
+.DS_Store
